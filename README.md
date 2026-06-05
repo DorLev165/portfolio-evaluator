@@ -1,5 +1,7 @@
 # Portfolio Evaluator
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dorlev165-portfolio-evaluator.streamlit.app/)
+
 A web-based portfolio analytics tool that computes beta, correlation, and AI-powered hedging suggestions for stock portfolios. Enter positions manually, paste broker data, or upload a screenshot, and the app fetches live market data to analyze risk vs. a chosen benchmark.
 
 ## Features
